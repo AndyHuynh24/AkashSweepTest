@@ -1,0 +1,21 @@
+{
+  "accuracy": 0.9335,
+  "loss": 0.3886891178250313,
+  "duration_s": 12.806786298751831,
+  "loss_curve": [
+    0.46791196115016936,
+    0.3886891178250313
+  ],
+  "acc_curve": [
+    0.9224,
+    0.9335
+  ],
+  "hyperparams": {
+    "lr": 0.01,
+    "batch_size": 64,
+    "hidden_dim": 128,
+    "dropout": 0.2,
+    "optimizer": "adam",
+    "epochs": 2
+  }
+}
